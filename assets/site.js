@@ -13,6 +13,8 @@
   var skipLink = document.getElementById("payment-guide-skip");
   var continueLink = document.getElementById("payment-guide-continue");
   var status = document.getElementById("payment-guide-status");
+  var productIntro = document.getElementById("payment-guide-product-intro");
+  var productOutro = document.getElementById("payment-guide-product-outro");
 
   function preserveAttribution(href) {
     if (!window.BelleFunnel) return href;
@@ -27,9 +29,23 @@
     if (!video) return;
     video.pause();
     try { video.currentTime = 0; } catch (error) { /* Metadata may not be loaded yet. */ }
+    video.hidden = true;
+    if (productIntro) productIntro.hidden = false;
+    if (productOutro) productOutro.hidden = true;
     if (continueLink) continueLink.hidden = true;
     if (playButton) playButton.textContent = "ASSISTIR AO VÍDEO";
     if (status) status.textContent = "O vídeo é opcional. Use os controlos para assistir ou avance para o checkout.";
+  }
+
+  function playGuide() {
+    if (productIntro) productIntro.hidden = true;
+    if (productOutro) productOutro.hidden = true;
+    video.hidden = false;
+    if (video.ended) video.currentTime = 0;
+    if (continueLink) continueLink.hidden = true;
+    video.play().catch(function () {
+      if (status) status.textContent = "Não foi possível iniciar o vídeo. Pode tentar novamente ou avançar para o checkout.";
+    });
   }
 
   Array.prototype.forEach.call(document.querySelectorAll("a.checkout-link"), function (link) {
@@ -56,10 +72,12 @@
 
   if (playButton && video) {
     playButton.addEventListener("click", function () {
-      if (video.paused) {
-        video.play().catch(function () {
-          if (status) status.textContent = "Não foi possível iniciar o vídeo. Pode tentar novamente ou avançar para o checkout.";
-        });
+      if (productIntro && !productIntro.hidden) {
+        playGuide();
+      } else if (productOutro && !productOutro.hidden) {
+        playGuide();
+      } else if (video.paused) {
+        playGuide();
       } else {
         video.pause();
       }
@@ -72,6 +90,8 @@
       if (!video.ended) playButton.textContent = video.currentTime > 0 ? "CONTINUAR VÍDEO" : "ASSISTIR AO VÍDEO";
     });
     video.addEventListener("ended", function () {
+      video.hidden = true;
+      if (productOutro) productOutro.hidden = false;
       playButton.textContent = "REVER VÍDEO";
       continueLink.hidden = false;
       if (status) status.textContent = "Vídeo concluído. Pode continuar para o checkout ou rever o vídeo.";

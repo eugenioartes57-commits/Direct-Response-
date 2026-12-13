@@ -265,6 +265,12 @@ h3 { line-height: 1.25; }
 .payment-guide-close { position: absolute; top: 16px; right: 17px; display: grid; width: 40px; height: 40px; place-items: center; border: 1px solid var(--line); border-radius: 50%; background: var(--white); color: var(--ink); font-size: 26px; line-height: 1; cursor: pointer; }
 .payment-guide-title { padding-right: 38px; }
 .payment-guide-intro { max-width: 590px; margin-bottom: 19px; color: var(--muted); }
+.payment-guide-product { display: flex; align-items: center; gap: 17px; margin: 14px 0; padding: 11px; border: 1px solid var(--line); border-radius: 15px; background: var(--white); }
+.payment-guide-product img { flex: 0 0 136px; width: 136px; height: 100px; border-radius: 10px; object-fit: cover; }
+.payment-guide-product div { display: grid; gap: 4px; }
+.payment-guide-product span { color: var(--rose-dark); font-size: 10px; font-weight: 700; letter-spacing: .12em; }
+.payment-guide-product strong { font-size: 16px; line-height: 1.35; }
+.payment-guide-product b { color: var(--rose-dark); font-size: 22px; }
 .payment-guide-video { display: block; width: 100%; max-height: 56vh; aspect-ratio: 16 / 9; border-radius: 14px; background: #171316; object-fit: contain; }
 .payment-guide-status { min-height: 24px; margin: 11px 0 0; color: var(--muted); font-size: 12px; }
 .payment-guide-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 14px; }
@@ -277,6 +283,11 @@ h3 { line-height: 1.25; }
   .payment-guide-close { top: 12px; right: 11px; width: 36px; height: 36px; }
   .payment-guide-title { padding-right: 28px; font-size: 25px; }
   .payment-guide-intro { font-size: 14px; }
+  .payment-guide-product { gap: 11px; padding: 8px; }
+  .payment-guide-product img { flex-basis: 92px; width: 92px; height: 76px; }
+  .payment-guide-product span { font-size: 9px; }
+  .payment-guide-product strong { font-size: 13px; }
+  .payment-guide-product b { font-size: 19px; }
   .payment-guide-video { max-height: 38vh; border-radius: 10px; }
   .payment-guide-actions { grid-template-columns: 1fr; gap: 8px; }
   .payment-guide-continue { grid-column: auto; }

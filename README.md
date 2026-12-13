@@ -6,7 +6,7 @@ Site estático compatível com Netlify. A página de vendas abre directamente na
 
 Publique o conteúdo desta pasta na raiz do site Netlify existente. O checkout permanece em `https://pay.zukanipay.com/curso-completo-de-alongamento-de-unhas-do-zero`.
 
-Antes de abrir o checkout, os botões de compra apresentam um vídeo opcional sobre o pagamento (`assets/videos/guia-pagamento-zukani.mp4`). A pessoa pode assistir e depois continuar para o checkout ou saltar o vídeo e ir directamente para o pagamento.
+Antes de abrir o checkout, os botões de compra apresentam a imagem, o nome e o preço de 2.999 Kz do curso no ecrã do vídeo. O ficheiro MP4 do tutorial (`assets/videos/guia-pagamento-zukani.mp4`) permanece original; a apresentação do produto aparece antes e depois da reprodução. A pessoa pode continuar para o checkout ou saltar o vídeo e ir directamente para o pagamento.
 
 As imagens da capa, conversas da Bruna e Tatiana e os módulos/técnicas estão incluídos localmente em `assets/images/`. As fotografias de apoio do Unsplash permanecem externas e dependem de ligação ao serviço.
 
