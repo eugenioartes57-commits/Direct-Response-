@@ -12,7 +12,7 @@
   try { stored = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}"); } catch (error) { stored = {}; }
 
   var params = new URLSearchParams(window.location.search);
-  // Keep one attribution record across the quiz → sales → checkout journey, but clear stale data on a new tab/session.
+  // Keep attribution data through the direct sales page → checkout journey, but clear stale data on a new tab/session.
   try {
     var sessionStart = Number(sessionStorage.getItem("belle_nail_session_started_at"));
     var activeJourney = sessionStart > 0 && Date.now() - sessionStart < 24 * 60 * 60 * 1000;
@@ -50,7 +50,10 @@
   stored.creative = creative;
   stored.creative_angle = creative === "criativo_1" ? "Ganhar o próprio dinheiro" : (creative === "criativo_2" ? "Aprender uma nova profissão" : (stored.creative_angle || ""));
   stored.utms = utms;
-  stored.answers = Array.isArray(stored.answers) ? stored.answers : [];
+  delete stored.answers;
+  delete stored.score;
+  delete stored.lead_class;
+  delete stored.quiz_completed_at;
   persist();
 
   function persist() {
@@ -119,9 +122,6 @@
     if (stored.source && stored.source !== "não identificado" && !url.searchParams.has("ad_source")) url.searchParams.set("ad_source", stored.source);
     if (stored.campaign && !url.searchParams.has("campaign")) url.searchParams.set("campaign", stored.campaign);
     if (stored.creative && stored.creative !== "não identificado" && !url.searchParams.has("ad_creative")) url.searchParams.set("ad_creative", stored.creative);
-    if (Array.isArray(stored.answers) && stored.answers.length && !url.searchParams.has("quiz_answers")) url.searchParams.set("quiz_answers", stored.answers.join(","));
-    if (Number.isFinite(stored.score) && !url.searchParams.has("quiz_score")) url.searchParams.set("quiz_score", String(stored.score));
-    if (stored.lead_class && !url.searchParams.has("lead_class")) url.searchParams.set("lead_class", stored.lead_class);
     if (stored.sales_visited && !url.searchParams.has("sales_visit")) url.searchParams.set("sales_visit", "1");
     return url.toString();
   }
