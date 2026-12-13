@@ -6,6 +6,8 @@ Site estático compatível com Netlify. A página de vendas abre directamente na
 
 Publique o conteúdo desta pasta na raiz do site Netlify existente. O checkout permanece em `https://pay.zukanipay.com/curso-completo-de-alongamento-de-unhas-do-zero`.
 
+Antes de abrir o checkout, os botões de compra apresentam um vídeo opcional sobre o pagamento (`assets/videos/guia-pagamento-zukani.mp4`). A pessoa pode assistir e depois continuar para o checkout ou saltar o vídeo e ir directamente para o pagamento.
+
 As imagens da capa, conversas da Bruna e Tatiana e os módulos/técnicas estão incluídos localmente em `assets/images/`. As fotografias de apoio do Unsplash permanecem externas e dependem de ligação ao serviço.
 
 ## Anúncios e atribuição
@@ -23,7 +25,7 @@ O Pixel da Meta `853730377835185` envia `PageView` e a página de vendas envia `
 
 ## Utmify
 
-O script da Utmify está no `<head>` da página principal e de `/vendas/`. Os CTAs são links normais para o checkout e preservam os parâmetros de atribuição.
+O script da Utmify está no `<head>` da página principal e de `/vendas/`. A janela do vídeo mantém uma opção de link directo para o checkout; os parâmetros de atribuição são preservados.
 
 ## Verificação local
 

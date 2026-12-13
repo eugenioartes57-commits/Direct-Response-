@@ -258,3 +258,27 @@ h3 { line-height: 1.25; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+
+.payment-guide-dialog { width: min(720px, calc(100vw - 28px)); max-width: none; max-height: calc(100vh - 28px); max-height: calc(100dvh - 28px); margin: auto; padding: 0; overflow: auto; border: 1px solid var(--line); border-radius: 22px; background: var(--cream); color: var(--ink); box-shadow: 0 24px 80px rgba(36, 15, 24, .32); }
+.payment-guide-dialog::backdrop { background: rgba(37, 19, 26, .68); backdrop-filter: blur(3px); }
+.payment-guide-content { position: relative; padding: clamp(22px, 4vw, 38px); }
+.payment-guide-close { position: absolute; top: 16px; right: 17px; display: grid; width: 40px; height: 40px; place-items: center; border: 1px solid var(--line); border-radius: 50%; background: var(--white); color: var(--ink); font-size: 26px; line-height: 1; cursor: pointer; }
+.payment-guide-title { padding-right: 38px; }
+.payment-guide-intro { max-width: 590px; margin-bottom: 19px; color: var(--muted); }
+.payment-guide-video { display: block; width: 100%; max-height: 56vh; aspect-ratio: 16 / 9; border-radius: 14px; background: #171316; object-fit: contain; }
+.payment-guide-status { min-height: 24px; margin: 11px 0 0; color: var(--muted); font-size: 12px; }
+.payment-guide-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 14px; }
+.payment-guide-actions .button { width: 100%; min-height: 52px; padding-inline: 13px; font-size: 12px; }
+.payment-guide-continue { grid-column: 1 / -1; }
+.payment-guide-skip { border: 1px solid var(--line); }
+@media (max-width: 680px) {
+  .payment-guide-dialog { width: calc(100vw - 16px); max-height: calc(100vh - 16px); max-height: calc(100dvh - 16px); border-radius: 17px; }
+  .payment-guide-content { padding: 25px 16px 18px; }
+  .payment-guide-close { top: 12px; right: 11px; width: 36px; height: 36px; }
+  .payment-guide-title { padding-right: 28px; font-size: 25px; }
+  .payment-guide-intro { font-size: 14px; }
+  .payment-guide-video { max-height: 38vh; border-radius: 10px; }
+  .payment-guide-actions { grid-template-columns: 1fr; gap: 8px; }
+  .payment-guide-continue { grid-column: auto; }
+  .payment-guide-actions .button { min-height: 50px; font-size: 11px; }
+}

@@ -37,7 +37,7 @@
         <p>Mesmo que nunca tenha pegado num alicate de cutículas, pode começar a aprender através de aulas online, passo a passo, ao seu ritmo e sem precisar de frequentar uma escola presencial.</p>
         <p>Imagine poder praticar em casa, desenvolver as suas técnicas e preparar-se para começar a atender as suas primeiras clientes!</p>
         <div class="price-line"><span class="old-price">De 15.000 Kz</span><strong>por apenas <b>2.999 Kz</b></strong></div>
-        <a class="button button-primary checkout-link" href="https://pay.zukanipay.com/curso-completo-de-alongamento-de-unhas-do-zero" target="_blank" rel="noopener noreferrer">QUERO APRENDER MANICURE E PEDICURE</a>
+        <a class="button button-primary checkout-link" href="https://pay.zukanipay.com/curso-completo-de-alongamento-de-unhas-do-zero" target="_blank" rel="noopener noreferrer" aria-haspopup="dialog" aria-controls="payment-guide-dialog">QUERO APRENDER MANICURE E PEDICURE</a>
         <p class="fine-print">Acesso online após confirmação do pagamento. Pagamento processado pelo checkout atual.</p>
       </div>
       <div class="hero-media">
@@ -180,7 +180,7 @@
         <p>Acesso à formação online com conteúdos de manicure e pedicure, técnicas de alongamento, manutenção, remoção, esmaltação e decoração.</p>
         <ul class="check-list offer-list"><li>Aulas para acompanhar ao seu ritmo.</li><li>Conteúdos organizados do básico ao avançado.</li><li>Aprendizagem online para estudar em casa.</li><li>Lista de materiais apresentada no conteúdo do curso.</li></ul>
         <div class="offer-price"><span>De <s>15.000 Kz</s></span><strong>2.999 Kz</strong><span>acesso ao curso</span></div>
-        <a class="button button-primary checkout-link" href="https://pay.zukanipay.com/curso-completo-de-alongamento-de-unhas-do-zero" target="_blank" rel="noopener noreferrer">SIM! QUERO COMEÇAR A APRENDER</a>
+        <a class="button button-primary checkout-link" href="https://pay.zukanipay.com/curso-completo-de-alongamento-de-unhas-do-zero" target="_blank" rel="noopener noreferrer" aria-haspopup="dialog" aria-controls="payment-guide-dialog">SIM! QUERO COMEÇAR A APRENDER</a>
         <p class="fine-print">A compra é concluída no checkout atual da Zukani Pay.</p>
       </div>
     </section>
@@ -224,11 +224,29 @@
         <h2>A sua próxima habilidade pode começar com uma decisão!</h2>
         <p>Não precisa de saber tudo hoje. Não precisa de ter experiência. Precisa apenas de começar a aprender e colocar os conhecimentos em prática.</p>
         <div class="price-line"><strong>2.999 Kz</strong></div>
-        <a class="button button-light checkout-link" href="https://pay.zukanipay.com/curso-completo-de-alongamento-de-unhas-do-zero" target="_blank" rel="noopener noreferrer">QUERO GARANTIR O MEU ACESSO AGORA</a>
+        <a class="button button-light checkout-link" href="https://pay.zukanipay.com/curso-completo-de-alongamento-de-unhas-do-zero" target="_blank" rel="noopener noreferrer" aria-haspopup="dialog" aria-controls="payment-guide-dialog">QUERO GARANTIR O MEU ACESSO AGORA</a>
       </div>
     </section>
   </main>
   <footer class="site-footer"><p>Belle Nail Academy · Formação online de manicure e pedicure.</p><p><a href="https://chipper-dusk-6f6f40.netlify.app/#termos">Termos de Uso</a><span aria-hidden="true"> · </span><a href="https://chipper-dusk-6f6f40.netlify.app/#privacidade">Política de Privacidade</a></p><small>Os resultados individuais podem variar. A compra é processada no checkout da Zukani Pay.</small></footer>
-  <div class="mobile-sticky-cta"><a class="button button-primary checkout-link" href="https://pay.zukanipay.com/curso-completo-de-alongamento-de-unhas-do-zero" target="_blank" rel="noopener noreferrer">CONHECER O CURSO · 2.999 Kz</a></div>
+  <div class="mobile-sticky-cta"><a class="button button-primary checkout-link" href="https://pay.zukanipay.com/curso-completo-de-alongamento-de-unhas-do-zero" target="_blank" rel="noopener noreferrer" aria-haspopup="dialog" aria-controls="payment-guide-dialog">CONHECER O CURSO · 2.999 Kz</a></div>
+  <dialog class="payment-guide-dialog" id="payment-guide-dialog" aria-labelledby="payment-guide-title" aria-describedby="payment-guide-intro payment-guide-status">
+    <div class="payment-guide-content">
+      <button class="payment-guide-close" id="payment-guide-close" type="button" aria-label="Fechar esta janela">×</button>
+      <p class="eyebrow">ANTES DE PAGAR · VÍDEO OPCIONAL</p>
+      <h2 class="payment-guide-title" id="payment-guide-title">Quer ver como fazer o pagamento?</h2>
+      <p class="payment-guide-intro" id="payment-guide-intro">Este vídeo explica o processo no checkout. Pode assistir agora ou avançar directamente se já sabe pagar numa plataforma de checkout.</p>
+      <video class="payment-guide-video" id="payment-guide-video" controls playsinline preload="metadata">
+        <source src="/assets/videos/guia-pagamento-zukani.mp4" type="video/mp4">
+        O seu navegador não consegue reproduzir este vídeo. Pode avançar directamente para o checkout.
+      </video>
+      <p class="payment-guide-status" id="payment-guide-status" aria-live="polite">O vídeo é opcional. Use os controlos para assistir ou avance para o checkout.</p>
+      <div class="payment-guide-actions">
+        <button class="button button-primary" id="payment-guide-play" type="button">ASSISTIR AO VÍDEO</button>
+        <a class="button button-light payment-guide-skip" id="payment-guide-skip" href="https://pay.zukanipay.com/curso-completo-de-alongamento-de-unhas-do-zero" target="_blank" rel="noopener noreferrer">JÁ SEI PAGAR · IR DIRECTAMENTE AO CHECKOUT</a>
+        <a class="button button-primary payment-guide-continue" id="payment-guide-continue" href="https://pay.zukanipay.com/curso-completo-de-alongamento-de-unhas-do-zero" target="_blank" rel="noopener noreferrer" hidden>VÍDEO CONCLUÍDO · CONTINUAR PARA O CHECKOUT</a>
+      </div>
+    </div>
+  </dialog>
 </body>
 </html>
