@@ -4,7 +4,7 @@
   var record = window.BelleFunnel ? window.BelleFunnel.getRecord() : {};
   if (window.BelleFunnel) {
     window.BelleFunnel.updateRecord({ sales_visited: true, sales_visited_at: new Date().toISOString() });
-    window.BelleFunnel.track("ViewContent", { content_name: "Curso Online de Manicure e Pedicure", content_type: "product", value: 6550, currency: "AOA", lead_class: record.lead_class || "" });
+    window.BelleFunnel.track("ViewContent", { content_name: "Curso Online de Manicure e Pedicure", content_type: "product", value: 2999, currency: "AOA", lead_class: record.lead_class || "" });
   }
 
   Array.prototype.forEach.call(document.querySelectorAll("a.checkout-link"), function (link) {
