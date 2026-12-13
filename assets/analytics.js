@@ -7,7 +7,7 @@
   };
 
   var STORAGE_KEY = "belle_nail_funnel_v1";
-  var UTM_KEYS = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term", "fbclid", "gclid", "ttclid"];
+  var UTM_KEYS = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term", "fbclid", "gclid", "ttclid", "src", "sck"];
   var stored = {};
   try { stored = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}"); } catch (error) { stored = {}; }
 
@@ -50,10 +50,6 @@
   stored.creative = creative;
   stored.creative_angle = creative === "criativo_1" ? "Ganhar o próprio dinheiro" : (creative === "criativo_2" ? "Aprender uma nova profissão" : (stored.creative_angle || ""));
   stored.utms = utms;
-  delete stored.answers;
-  delete stored.score;
-  delete stored.lead_class;
-  delete stored.quiz_completed_at;
   persist();
 
   function persist() {

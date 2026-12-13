@@ -15,6 +15,22 @@
   var status = document.getElementById("payment-guide-status");
   var productIntro = document.getElementById("payment-guide-product-intro");
   var productOutro = document.getElementById("payment-guide-product-outro");
+  var stickyCta = document.querySelector(".mobile-sticky-cta");
+
+  if (stickyCta) {
+    var stickyUpdatePending = false;
+    function updateStickyCta() {
+      if (stickyUpdatePending) return;
+      stickyUpdatePending = true;
+      window.requestAnimationFrame(function () {
+        stickyCta.classList.toggle("is-visible", window.scrollY > Math.max(240, window.innerHeight * 0.45));
+        stickyUpdatePending = false;
+      });
+    }
+    updateStickyCta();
+    window.addEventListener("scroll", updateStickyCta, { passive: true });
+    window.addEventListener("resize", updateStickyCta, { passive: true });
+  }
 
   function preserveAttribution(href) {
     if (!window.BelleFunnel) return href;

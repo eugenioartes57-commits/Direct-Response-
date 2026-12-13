@@ -1,0 +1,12 @@
+{
+  "name": "belle-nail-funnel",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site estático mobile-first da Belle Nail Academy",
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
